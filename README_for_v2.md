@@ -6,8 +6,8 @@ The two themes in this folder were converted from the original Typora 1 CSS them
 
 | Theme | Downloadable file | Source folder | Style |
 | --- | --- | --- | --- |
-| Technical | [`github2-lego-technical_for_v2.typora-theme`](../github2-lego-technical_for_v2.typora-theme) | [`github2-lego-technical-for-v2/`](../github2-lego-technical-for-v2/) | H1 centered, structured headings, grid tables, wide technical code blocks |
-| Reading | [`github2-lego-reading_for_v2.typora-theme`](../github2-lego-reading_for_v2.typora-theme) | [`github2-lego-reading-for-v2/`](../github2-lego-reading-for-v2/) | Left-aligned H1, H2 separator, spacious long-form prose |
+| Technical | [`github2-lego-technical_for_v2.typora-theme`](github2-lego-technical_for_v2.typora-theme) | [`github2-lego-technical-for-v2/`](github2-lego-technical-for-v2/) | H1 centered, structured headings, grid tables, wide technical code blocks |
+| Reading | [`github2-lego-reading_for_v2.typora-theme`](github2-lego-reading_for_v2.typora-theme) | [`github2-lego-reading-for-v2/`](github2-lego-reading-for-v2/) | Left-aligned H1, H2 separator, spacious long-form prose |
 
 1. In Typora **2.0 beta**, open **Settings → View → Install from Local File…**.
 2. Choose a `*_for_v2.typora-theme` file, accept installation, and select the theme.
