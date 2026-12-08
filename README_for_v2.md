@@ -1,4 +1,4 @@
-# GitHub2 Lego for Typora 2 — v2.2
+# GitHub2 Lego for Typora 2 — v2.2.1
 
 Native Typora 2 themes converted from the original MacDown GitHub2 design. Four independent themes are available: Technical Light/Dark and Reading Light/Dark.
 
@@ -11,14 +11,26 @@ Native Typora 2 themes converted from the original MacDown GitHub2 design. Four 
 
 Install via **Typora 2 → Settings → View → Install from Local File…** and choose a `.typora-theme` package. Alternatively, copy the matching source folder into the Themes directory.
 
-## Fixes in v2.2
+## v2.2.1 — responsive table correction
 
-1. **TOC spacing:** the green accent is now a real inline-start border and the TOC reserves inner spacing, so the first H1/TOC item no longer touches or overlaps the bar.
-2. **Table width:** tables use the document column width with fixed layout; long words, URLs and inline code wrap inside cells instead of stretching the page.
-3. **Blockquotes:** vertical padding is added above and below quote content.
-4. **Code blocks:** a soft filled background with no visible border or outline. Shiki syntax highlighting remains native to Typora 2.
-5. **Dark variants:** dedicated dark themes use `color-scheme = "dark"`, `github-dark` syntax and tuned page/window, code, table, quote, TOC, alert and custom-tag colors.
+Tables now use content-driven automatic column sizing inside the writing column:
 
-Technical heading numbering remains compatible with Typora 2's **View → Auto Numbering**; it avoids virtualized cross-block CSS counters. The actual Typora desktop app is not available in this environment, so please perform final visual acceptance in Typora 2.
+- The table width is explicitly constrained to 100% of the available content width, overriding intrinsic or inline width.
+- Column widths adapt to cell content and available space with `table-layout: auto`, rather than fixed equal columns.
+- Cells, links, URLs and inline code wrap when needed, including long unbroken identifiers.
+- No horizontal-scroll layout is introduced; the complete table remains within the page width.
+
+This corrects the earlier v2.2 behavior where a table could still become wider than the document or force horizontal scrolling.
+
+## Other v2.2 fixes retained
+
+1. **TOC spacing:** the green accent is a real inline-start border with inner spacing.
+2. **Blockquotes:** vertical breathing room above and below quote content.
+3. **Code blocks:** soft filled background with no visible border or outline; Shiki highlighting remains native to Typora 2.
+4. **Dark variants:** dedicated dark palettes for page/window, code, table, quote, TOC, alerts and custom tags.
+
+Technical heading numbering remains compatible with Typora 2's **View → Auto Numbering**; it avoids virtualized cross-block CSS counters.
+
+The actual Typora desktop app is not available in this environment. The CSS and package structure have been checked, but final visual acceptance should still be performed in Typora 2.
 
 Reference: https://docs.typora.io/extensions/themes

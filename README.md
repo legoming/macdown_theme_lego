@@ -51,9 +51,9 @@
 - https://support.typora.io/Code-Block-Styles/
 - https://support.typora.io/What%27s-New-1.8/
 
-## Typora 2.2 — 原生主题（for_v2）
+## Typora 2.2.1 — 原生主题（for_v2）
 
-现提供四个 Typora 2 原生主题：Technical Light / Dark、Reading Light / Dark。修复 TOC 绿色边框与标题重叠、表格超宽、引用块上下留白及代码块无背景问题。
+现提供四个 Typora 2 原生主题：Technical Light / Dark、Reading Light / Dark。修复 TOC 绿色边框与标题重叠、引用块上下留白及代码块无背景问题；表格采用内容自适应列宽和自动换行，始终限制在正文宽度内，不再横向滚动。
 
 - [Technical Light](github2-lego-technical_for_v2.typora-theme) · [Technical Dark](github2-lego-technical-dark_for_v2.typora-theme)
 - [Reading Light](github2-lego-reading_for_v2.typora-theme) · [Reading Dark](github2-lego-reading-dark_for_v2.typora-theme)

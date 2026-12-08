@@ -1,4 +1,4 @@
-/* GitHub2 Lego for Typora v2.2 — shared decoration layer.
+/* GitHub2 Lego for Typora v2.2.1 — shared decoration layer.
  * Layout, element spacing and syntax palettes are defined in theme.toml.
  * Select only stable Typora v2 block classes.
  */
@@ -9,9 +9,38 @@
   border-radius: 5px; padding-block: .55em;
   padding-inline-start: 1.1em; padding-inline-end: .8em;
 }
-.ty-document .md-table { width: 100%; max-width: 100%; table-layout: fixed; }
-.ty-document .md-table :is(th, td) { min-width: 0; overflow-wrap: anywhere; word-break: normal; }
-.ty-document .md-table code { white-space: normal; overflow-wrap: anywhere; }
+/* Responsive tables: fit the writing column and wrap content instead of scrolling.
+ * Typora's .md-table class is on the actual <table> element.
+ */
+.ty-document table.md-table,
+.typora-export table.md-table {
+  display: table;
+  box-sizing: border-box;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  table-layout: auto !important;
+}
+.ty-document table.md-table col,
+.typora-export table.md-table col {
+  width: auto !important;
+}
+.ty-document table.md-table :is(th, td),
+.typora-export table.md-table :is(th, td) {
+  box-sizing: border-box;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+.ty-document table.md-table :is(th, td) :is(code, a),
+.typora-export table.md-table :is(th, td) :is(code, a) {
+  white-space: inherit !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
 .ty-document .md-blockquote { padding-block: .6em; }
 .ty-document .md-fences {
   background-color: var(--theme-code-bg, #f6f8fa);
