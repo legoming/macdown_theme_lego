@@ -1,0 +1,172 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+name = "GitHub2 Lego Technical Dark for Typora 2"
+color-scheme = "dark"
+author = "legoming / Typora v2 adaptation"
+version = "2.2.0"
+description = "GitHub2 Lego Technical Dark for Typora 2 — native Typora 2 theme with TOML styling and Shiki syntax highlighting."
+css = "theme.css"
+
+[vars]
+body-font = 'Lato, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif'
+heading-font = 'Lato, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif'
+mono-font = '"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace'
+font-size = "16px"
+line-height = 1.72
+content-width = "876px"
+paragraph-spacing = "0.67em"
+text-align = "left"
+bg = "#151b23"
+text = "#c9d1d9"
+heading = "#e6edf3"
+muted = "#8b949e"
+accent = "#79c0ff"
+link = "#79c0ff"
+syntax-marker = "#8b949e"
+surface = "#212b36"
+surface-hover = "#303b49"
+code-bg = "#1c2632"
+inline-code-bg = "#252f3b"
+border = "#354252"
+highlight = "#5a4b20"
+selection = "#264f78"
+block-selection = "#22364c"
+caret = "#79c0ff"
+del = "#7d8590"
+alert-note = "#79c0ff"
+alert-tip = "#56d364"
+alert-important = "#d2a8ff"
+alert-warning = "#e3b341"
+alert-caution = "#ff7b72"
+lego-toc-bg = "#1c2a23"
+lego-toc-accent = "#56b37b"
+lego-inline-fg = "#f0a8bf"
+
+lego-code-fg = "#d6deeb"
+lego-quote-bg = "#1c2530"
+lego-quote-bar = "#62768b"
+lego-kbd-shadow = "#111820"
+lego-details-border = "#426e69"
+lego-summary-fg = "#8ab4f8"
+lego-note-bg = "#172d3d"
+lego-note-fg = "#9ecbff"
+lego-warning-bg = "#3a2526"
+lego-warning-fg = "#ffaaa4"
+lego-caution-bg = "#3a3020"
+lego-caution-fg = "#f2c879"
+lego-important-bg = "#302842"
+lego-important-fg = "#d8b9ff"
+lego-point-bg = "#252b45"
+lego-point-fg = "#b4c1ff"
+lego-term-bg = "#33243a"
+lego-term-fg = "#e4b7f4"
+lego-dogfood-bg = "#252c32"
+lego-dogfood-fg = "#b7c4c9"
+lego-objective-bg = "#1e3232"
+lego-objective-fg = "#91d4c8"
+lego-success-bg = "#1d342b"
+lego-success-fg = "#8fdbb2"
+lego-fixme-bg = "#3a2526"
+lego-fixme-fg = "#ffaaa4"
+lego-hlred-bg = "#63383d"
+lego-hlred-fg = "#ffd9dc"
+lego-hlgreen-bg = "#29452d"
+lego-hlgreen-fg = "#c8f0c2"
+lego-hlblue-bg = "#253b58"
+lego-hlblue-fg = "#c2ddff"
+lego-hlgray-bg = "#343b46"
+lego-hlgray-fg = "#e3e7ed"
+lego-hllink-bg = "#235c3a"
+lego-hllink-fg = "#e1ffe8"
+lego-hllink-label-bg = "#3b4652"
+lego-hllink-label-fg = "#e7edf3"
+lego-annotation = "#ff9aa2"
+lego-negative = "#ff7b72"
+
+[elements.headings]
+weight = 650
+color = "$heading"
+line-height = 1.35
+
+[elements.h1]
+size = "2.0em"
+margin = ["1.35em", "0.85em"]
+align = "center"
+
+[elements.h2]
+size = "1.67em"
+margin = ["1.35em", "0.62em"]
+rule = "none"
+rule-color = "$border"
+
+[elements.h3]
+size = "1.36em"
+margin = ["1.22em", "0.52em"]
+
+[elements.h4]
+size = "1.19em"
+margin = ["1.05em", "0.45em"]
+
+[elements.h5]
+size = "1.07em"
+margin = ["1em", "0.4em"]
+
+[elements.h6]
+size = "1.0em"
+margin = ["0.9em", "0.35em"]
+color = "$muted"
+
+[elements.blockquote]
+style = "bar"
+bar-color = "$lego-quote-bar"
+bar-width = "3px"
+color = "$muted"
+bg = "$lego-quote-bg"
+
+[elements.code-block]
+style = "flat"
+bg = "$code-bg"
+color = "$lego-code-fg"
+radius = "8px"
+font-size = "0.875em"
+
+[elements.inline-code]
+bg = "$inline-code-bg"
+color = "$lego-inline-fg"
+radius = "4px"
+
+[elements.table]
+style = "grid"
+border = "$border"
+header-bg = "$surface"
+stripe = "#1b2530"
+
+[elements.link]
+color = "$link"
+underline = "hover"
+
+[elements.strong]
+color = "$heading"
+weight = 650
+
+[elements.hr]
+color = "$border"
+thickness = "1px"
+
+[elements.list]
+bullet = "disc"
+marker-color = "$muted"
+
+[chrome]
+sidebar-bg = "#151b23"
+page-bg = "$bg"
+text = "$text"
+text-muted = "$muted"
+divider = "$border"
+border = "$border"
+accent = "$accent"
+hover-bg = "#303b49"
+tree-selected-bg = "#29394d"
+tree-selected-fg = "#e6edf3"
+
+[syntax]
+dark = "github-dark"

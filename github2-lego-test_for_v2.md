@@ -1,46 +1,73 @@
-# GitHub2 Lego — Typora 2.0 test
+# GitHub2 Lego Typora v2.2 — regression test
 
-> [!NOTE]
-> Notes use Typora 2 native GitHub-style alerts.
+Compare Technical / Reading in Light and Dark modes.
 
-> [!WARNING]
-> Warning callout example.
+## 1. Table width
 
-## Architecture
+The table must remain within the text column. Long URLs and code identifiers must wrap.
 
-### Android system code
+| Short | Medium width header | Very long column heading intended to stress available width | Value |
+|---|---|---|---|
+| A | Android Framework | https://example.com/a/very/long/path/that/should/wrap/inside/the/table/cell/without/expanding/the/document/column | 123 |
+| B | AAOS | `com.example.automotive.very.long.package.name.without.spaces` | 456 |
+| C | Long text inside a cell should wrap without widening the document column. | Text | 789 |
+
+## 2. TOC
+
+[TOC]
+
+## 3. Blockquote spacing
+
+> This quote should have visible breathing room at both the top and bottom.
+>
+> Second line to check multi-line spacing.
+
+## 4. Code block background
 
 ```java
-public final class DisplayManager {
-    private final String deviceId;
-    public DisplayManager(String id) {
-        this.deviceId = id;
+public final class VehicleService {
+    private static final String TAG = "VehicleService";
+
+    public void start() {
+        // One continuous code block, one soft background, no outline.
+        System.out.println(TAG + " started");
     }
 }
 ```
 
-```python
-for index in range(4):
-    print("hello", index)
+```kotlin
+class Car(val model: String) {
+    fun drive() = println("Driving $model")
+}
 ```
 
-Use `adb shell getprop ro.build.version.release` for diagnostics.
+## 5. Inline code and alerts
 
-## Comparison
+Inline code: `android.hardware.automotive`, `ActivityManagerService`.
 
-| Metric | Technical | Reading |
-|---|---|---|
-| Page width | 876px | 812px |
-| Headings | Structure-first | Reading-first |
-| Code | One card for entire fenced block | Same |
+> [!NOTE]
+> Note alert for both light and dark palettes.
 
-> Quote block with **strong**, *emphasis*, and [link](https://docs.typora.io/).
+> [!WARNING]
+> Warning alert should remain readable in dark mode.
 
-- [x] Create two theme bundles
-- [ ] Verify installed appearance in Typora 2
+> [!TIP]
+> Tip alert should use a restrained accent.
+
+## 6. Legacy HTML blocks
+
+<note>Note block with readable foreground and background.</note>
+<warning>Warning block with readable foreground and background.</warning>
+<success>Success block with readable foreground and background.</success>
+
+## 7. Mermaid and math
+
+```mermaid
+flowchart TD
+    A[Boot] --> B[Framework Ready]
+    B --> C[Vehicle Service]
+```
 
 $$
 E = mc^2
 $$
-
-[TOC]
