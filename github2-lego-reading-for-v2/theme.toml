@@ -1,0 +1,132 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+name = "GitHub2 Lego Reading for Typora 2"
+color-scheme = "light"
+author = "legoming / Typora v2 adaptation"
+version = "2.1.0"
+description = "GitHub2 Lego Reading — native Typora 2 theme with TOML styling and Shiki syntax highlighting."
+css = "theme.css"
+
+[vars]
+body-font = 'Lato, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif'
+heading-font = 'Lato, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif'
+mono-font = '"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace'
+font-size = "16px"
+line-height = 1.78
+content-width = "812px"
+paragraph-spacing = "0.9em"
+text-align = "left"
+bg = "#ffffff"
+text = "#333a44"
+heading = "#222b36"
+muted = "#75808c"
+accent = "#2563eb"
+link = "#2563eb"
+syntax-marker = "#97a0ad"
+surface = "#f3f5f8"
+surface-hover = "#f1f3f6"
+code-bg = "#f8f9fb"
+inline-code-bg = "#f0f2f5"
+border = "#e3e8ef"
+highlight = "#fff0a8"
+selection = "#c9ddff"
+block-selection = "#eaf2ff"
+caret = "#2563eb"
+del = "#a5b0bd"
+alert-note = "#0969da"
+alert-tip = "#1f883d"
+alert-important = "#8250df"
+alert-warning = "#9a6700"
+alert-caution = "#cf222e"
+lego-toc-bg = "#f8faf9"
+lego-toc-accent = "#6fc18c"
+lego-inline-fg = "#a13a55"
+
+[elements.headings]
+weight = 650
+color = "$heading"
+line-height = 1.35
+
+[elements.h1]
+size = "2.1em"
+margin = ["1.35em", "0.85em"]
+align = "left"
+
+[elements.h2]
+size = "1.58em"
+margin = ["1.35em", "0.62em"]
+rule = "below"
+rule-color = "$border"
+
+[elements.h3]
+size = "1.28em"
+margin = ["1.22em", "0.52em"]
+
+[elements.h4]
+size = "1.13em"
+margin = ["1.05em", "0.45em"]
+
+[elements.h5]
+size = "1.04em"
+margin = ["1em", "0.4em"]
+
+[elements.h6]
+size = "0.95em"
+margin = ["0.9em", "0.35em"]
+color = "$muted"
+
+[elements.blockquote]
+style = "bar"
+bar-color = "#cbd5df"
+bar-width = "3px"
+color = "$muted"
+bg = "#f8fafc"
+
+[elements.code-block]
+style = "card"
+bg = "$code-bg"
+color = "#2a3442"
+border = "$border"
+radius = "8px"
+font-size = "0.875em"
+
+[elements.inline-code]
+bg = "$inline-code-bg"
+color = "$lego-inline-fg"
+radius = "4px"
+
+[elements.table]
+style = "card"
+border = "$border"
+header-bg = "$surface"
+stripe = "#fafbfc"
+
+[elements.link]
+color = "$link"
+underline = "hover"
+
+[elements.strong]
+color = "$heading"
+weight = 650
+
+[elements.hr]
+color = "$border"
+thickness = "1px"
+
+[elements.list]
+bullet = "disc"
+marker-color = "$muted"
+
+[chrome]
+sidebar-bg = "#fafbfc"
+page-bg = "$bg"
+text = "$text"
+text-muted = "$muted"
+divider = "$border"
+border = "$border"
+accent = "$accent"
+hover-bg = "#f1f3f6"
+tree-selected-bg = "#edf3fc"
+tree-selected-fg = "#263547"
+
+[syntax]
+light = "github-light"

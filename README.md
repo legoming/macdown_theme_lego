@@ -50,3 +50,14 @@
 - https://support.typora.io/Add-Custom-CSS/
 - https://support.typora.io/Code-Block-Styles/
 - https://support.typora.io/What%27s-New-1.8/
+
+
+## Typora 2.0 beta — 原生主题（for_v2）
+
+Typora 2 不再直接使用 v1 单文件 CSS 作为主题。两个新主题采用原生 `theme.toml` + `theme.css` 格式，提供可在 **Settings → View → Install from Local File…** 中安装的 `.typora-theme` 文件。
+
+- **Technical for v2**：[安装包](github2-lego-technical_for_v2.typora-theme) · [主题源码](github2-lego-technical-for-v2/)（H1 居中、技术表格、代码块优化；章节编号通过 Typora 2 的 **View → Auto Numbering** 实现）。
+- **Reading for v2**：[安装包](github2-lego-reading_for_v2.typora-theme) · [主题源码](github2-lego-reading-for-v2/)（左对齐标题、长文阅读布局）。
+- [迁移和安装指南](README_for_v2.md) · [测试文档](github2-lego-test_for_v2.md)
+
+原有 `GitHub2.css`、`github2-lego-technical.css`、`github2-lego-reading.css` 均保留，未更改。

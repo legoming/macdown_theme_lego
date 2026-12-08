@@ -1,0 +1,81 @@
+/* GitHub2 Lego for Typora v2 — decorative styles only.
+ * Layout, spacing, code syntax colours and tables are defined in theme.toml.
+ * v2 renders virtualized blocks: do not use CSS heading counters or neighbour selectors.
+ */
+
+/* A single container-level treatment: NEVER style inner code lines as cards. */
+.ty-document .md-fences {
+  box-shadow: inset 0 0 0 1px var(--color-border, #dbe2ea);
+  border-radius: 8px;
+}
+
+/* TOC stays in document flow rather than the MacDown fixed sidebar overlay. */
+.ty-document .md-toc {
+  background: var(--theme-lego-toc-bg, #f5faf6);
+  box-shadow: inset 4px 0 0 var(--theme-lego-toc-accent, #6fc18c);
+  border-radius: 5px;
+}
+
+/* Visual details not represented by the structured theme format. */
+.ty-document kbd {
+  color: var(--color-text, #303b48);
+  background: var(--color-surface, #f8fafc);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px var(--color-border, #dbe2ea), inset 0 -2px 0 #cbd3dd;
+  font-family: var(--ty-mono-font, ui-monospace, monospace);
+}
+.ty-document details {
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px #589289;
+}
+.ty-document summary { color: #2368cf; cursor: pointer; }
+.ty-document summary::marker { color: #2368cf; }
+
+/* Legacy GitHub2 special tags: subject to Typora v2 HTML sanitization settings.
+ * Prefer native GitHub alerts for portable Markdown. */
+.ty-document :is(note, warning, caution, important, point, term, objective, dogfood, success, fixme,
+                 .lego-note, .lego-warning, .lego-caution, .lego-important, .lego-point,
+                 .lego-term, .lego-objective, .lego-dogfood, .lego-success, .lego-fixme) {
+  display: block;
+  background: #e4f5fd;
+  color: #134e8e;
+  border-radius: 5px;
+  box-shadow: inset 4px 0 0 currentColor;
+}
+.ty-document :is(warning, .lego-warning) { background: #f9e9e7; color: #cc4237; }
+.ty-document :is(caution, .lego-caution) { background: #fdf3e2; color: #b74e2f; }
+.ty-document :is(important, .lego-important) { background: #fdf7e2; color: #4a4c4d; }
+.ty-document :is(point, .lego-point) { background: #e8eaf5; color: #5163b6; }
+.ty-document :is(term, .lego-term) { background: #f1e6f4; color: #8333a4; }
+.ty-document :is(dogfood, .lego-dogfood) { background: #eceff1; color: #607471; }
+.ty-document :is(objective, .lego-objective) { background: #e3f1f1; color: #589289; }
+.ty-document :is(success, .lego-success) { background: #e3f1f1; color: #31776b; }
+.ty-document :is(fixme, .lego-fixme) { background: #f9e9e7; color: #cc4237; }
+
+.ty-document :is(note, .lego-note)::before { content: "★  Note: "; font-weight: 700; }
+.ty-document :is(warning, .lego-warning)::before { content: "⚠  Warning: "; font-weight: 700; }
+.ty-document :is(caution, .lego-caution)::before { content: "!  Caution: "; font-weight: 700; }
+.ty-document :is(important, .lego-important)::before { content: "!  Important: "; font-weight: 700; }
+.ty-document :is(point, .lego-point)::before { content: "✦  Point: "; font-weight: 700; }
+.ty-document :is(term, .lego-term)::before { content: "▣  Term: "; font-weight: 700; }
+.ty-document :is(dogfood, .lego-dogfood)::before { content: "🐾  Dogfood: "; font-weight: 700; }
+.ty-document :is(objective, .lego-objective)::before { content: "◎  Objective: "; font-weight: 700; }
+.ty-document :is(success, .lego-success)::before { content: "✓  Success: "; font-weight: 700; }
+.ty-document :is(fixme, .lego-fixme)::before { content: "⚒  FixME: "; font-weight: 700; }
+
+.ty-document :is(c, cnc, cg) { font-weight: 400; }
+.ty-document c { color: #ae323b; }
+.ty-document cnc { color: red; }
+.ty-document cg { color: gray; }
+.ty-document :is(c, cg)::before { content: "  注:  "; }
+.ty-document cnc::before { content: "  N"; }
+.ty-document :is(hlred, hlgreen, hlblue, hlgray, hllink) {
+  border-radius: 4px;
+}
+.ty-document hlred { color: #fff; background: #b96d6d; }
+.ty-document hlgreen { color: #360; background: lime; }
+.ty-document hlblue { color: #00c; background: #9cf; }
+.ty-document hlgray { color: #000; background: #d3d3d3; }
+.ty-document hllink { color: #fff; background: #1ec547; }
+.ty-document hllink::before { content: "Link  "; color: #eee; background: #5c5c5c; }
+.ty-document img { border-radius: 5px; max-width: 100%; }
