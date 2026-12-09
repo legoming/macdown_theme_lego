@@ -1,0 +1,68 @@
+/* Shared v3 components. Layout overrides limited to unsupported table/quote/TOC settings. */
+.ty-document .md-toc, #write .md-toc {
+  box-sizing:border-box; max-width:100%; background:var(--theme-surface);
+  border:0; border-inline-start:2px solid var(--theme-border);
+  box-shadow:none; padding:12px 16px; border-radius:4px;
+}
+:is(.ty-document,#write,.typora-export) .md-table {
+  box-sizing:border-box!important; width:100%!important; min-width:0!important;
+  max-width:min(100%,var(--ty-content-width,100%))!important;
+}
+:is(.ty-document,#write,.typora-export) .md-table:not(table) { contain:inline-size; flex-shrink:1!important; }
+:is(.ty-document,#write,.typora-export) table {
+  box-sizing:border-box!important; width:100%!important; min-width:0!important;
+  max-width:min(100%,var(--ty-content-width,100%))!important; table-layout:auto!important;
+  font-size:var(--theme-table-font-size,14px); font-variant-numeric:tabular-nums;
+  --lego-columns:4;
+}
+:is(.ty-document,#write,.typora-export) table :is(colgroup,col,th,td) { width:auto!important; max-width:none!important; }
+:is(.ty-document,#write,.typora-export) table :is(th,td),
+:is(.ty-document,#write,.typora-export) table :is(th,td) * {
+  min-width:0!important; white-space:normal!important; overflow-wrap:anywhere!important; word-break:normal!important;
+}
+:is(.ty-document,#write,.typora-export) table :is(th,td) {
+  box-sizing:border-box!important; vertical-align:top;
+  padding-block:8px; padding-inline:min(var(--theme-cell-padding,8px),calc(24px / var(--lego-columns)))!important;
+  min-width:min(9ch,calc(min(var(--ty-content-width,840px),60vw) / var(--lego-columns) * .65))!important;
+}
+:is(.ty-document,#write,.typora-export) table th { font-weight:600; }
+:is(.ty-document,#write,.typora-export) table :is(th,td) :is(img,svg,video,canvas,pre,code) { max-width:100%!important; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(1)) { --lego-columns:1; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(2)) { --lego-columns:2; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(3)) { --lego-columns:3; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(4)) { --lego-columns:4; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(5)) { --lego-columns:5; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(6)) { --lego-columns:6; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(7)) { --lego-columns:7; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(8)) { --lego-columns:8; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(9)) { --lego-columns:9; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(10)) { --lego-columns:10; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(11)) { --lego-columns:11; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(12)) { --lego-columns:12; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(13)) { --lego-columns:13; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(14)) { --lego-columns:14; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(15)) { --lego-columns:15; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(16)) { --lego-columns:16; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(17)) { --lego-columns:17; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(18)) { --lego-columns:18; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(19)) { --lego-columns:19; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(20)) { --lego-columns:20; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(21)) { --lego-columns:21; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(22)) { --lego-columns:22; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(23)) { --lego-columns:23; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(24)) { --lego-columns:24; }
+:is(.ty-document,#write,.typora-export) table:has(> :is(thead,tbody) > tr:first-child > :is(th,td):first-child:nth-last-child(n+25)) { --lego-columns:32; }
+.ty-document .md-fences { background:var(--theme-code-bg); border:0; box-shadow:none; border-radius:8px; }
+.ty-document .md-blockquote:not(.md-alert) { padding-block:12px; }
+.ty-document :not(pre) > code { border:0; }
+.ty-document img { max-width:100%; }
+.ty-document :is(note,.lego-note,point,.lego-point,term,.lego-term,dogfood,.lego-dogfood) { --callout:var(--theme-alert-note); --callout-bg:var(--theme-note-bg); }
+.ty-document :is(success,.lego-success,objective,.lego-objective) { --callout:var(--theme-alert-tip); --callout-bg:var(--theme-tip-bg); }
+.ty-document :is(important,.lego-important) { --callout:var(--theme-alert-important); --callout-bg:var(--theme-important-bg); }
+.ty-document :is(warning,.lego-warning,caution,.lego-caution) { --callout:var(--theme-alert-warning); --callout-bg:var(--theme-warning-bg); }
+.ty-document :is(fixme,.lego-fixme) { --callout:var(--theme-alert-caution); --callout-bg:var(--theme-caution-bg); }
+.ty-document :is(note,point,term,dogfood,success,objective,important,warning,caution,fixme,.lego-note,.lego-point,.lego-term,.lego-dogfood,.lego-success,.lego-objective,.lego-important,.lego-warning,.lego-caution,.lego-fixme) {
+ display:block; color:var(--theme-text); background:var(--callout-bg); border-inline-start:3px solid var(--callout); border-radius:4px; padding:12px 16px;
+}
+.ty-document kbd { background:var(--theme-surface); border:1px solid var(--theme-border); border-radius:4px; }
+.ty-document summary { color:var(--theme-link); }

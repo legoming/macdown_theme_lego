@@ -60,3 +60,8 @@
 - [主题源码及安装说明](README_for_v2.md) · [回归测试文档](github2-lego-test_for_v2.md)
 
 旧版 Typora 1 CSS 主题保留不变。
+
+
+## Lego v3.0 — Engineering Design System
+
+[新一代主题说明](v3/DESIGN_SYSTEM.md) · [四个安装包](v3/dist/) · [回归测试](v3/tests/regression.md)。旧版保留。
