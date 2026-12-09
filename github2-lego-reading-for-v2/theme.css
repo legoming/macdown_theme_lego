@@ -1,4 +1,4 @@
-/* GitHub2 Lego for Typora v2.2.2 — shared decoration layer.
+/* GitHub2 Lego for Typora v2.2.3 — shared decoration layer.
  * Layout, element spacing and syntax palettes are defined in theme.toml.
  * Select only stable Typora v2 block classes.
  */
@@ -46,6 +46,42 @@
 :is(.ty-document, #write, .typora-export) table :is(th, td) :is(img, svg, video, canvas, pre, code, .md-math-inline) {
   max-width: 100% !important;
 }
+
+/* Protect short columns without changing automatic table layout.
+ * The minimum is capped by column count and available viewport space.
+ * Only cell boxes get a floor; nested text remains freely wrappable.
+ */
+:is(.ty-document, #write, .typora-export) table { --lego-column-count: 4; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(1)) { --lego-column-count: 1; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(2)) { --lego-column-count: 2; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(3)) { --lego-column-count: 3; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(4)) { --lego-column-count: 4; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(5)) { --lego-column-count: 5; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(6)) { --lego-column-count: 6; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(7)) { --lego-column-count: 7; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(8)) { --lego-column-count: 8; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(9)) { --lego-column-count: 9; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(10)) { --lego-column-count: 10; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(11)) { --lego-column-count: 11; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(12)) { --lego-column-count: 12; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(13)) { --lego-column-count: 13; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(14)) { --lego-column-count: 14; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(15)) { --lego-column-count: 15; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(16)) { --lego-column-count: 16; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(17)) { --lego-column-count: 17; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(18)) { --lego-column-count: 18; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(19)) { --lego-column-count: 19; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(20)) { --lego-column-count: 20; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(21)) { --lego-column-count: 21; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(22)) { --lego-column-count: 22; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(23)) { --lego-column-count: 23; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(24)) { --lego-column-count: 24; }
+:is(.ty-document, #write, .typora-export) table:has(> :is(thead, tbody) > tr:first-child > :is(th, td):first-child:nth-last-child(n+25)) { --lego-column-count: 32; }
+:is(.ty-document, #write, .typora-export) table :is(th, td) {
+  min-width: min(7ch, calc(min(var(--ty-content-width, 812px), 65vw) / var(--lego-column-count) * .65)) !important;
+  padding-inline: clamp(2px, calc(24px / var(--lego-column-count)), 8px) !important;
+}
+
 .ty-document .md-blockquote { padding-block: .6em; }
 .ty-document .md-fences {
   background-color: var(--theme-code-bg, #f6f8fa);

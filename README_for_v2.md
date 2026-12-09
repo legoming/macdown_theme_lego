@@ -39,3 +39,8 @@ Reference: https://docs.typora.io/extensions/themes
 ### v2.2.2 table follow-up
 
 Constrain table wrappers and actual tables to the writing column, reset explicit column widths, and wrap nested cell text. Automatic column allocation remains enabled; no horizontal scrolling workaround. Native Typora visual validation is pending.
+
+
+### v2.2.3 column readability
+
+Add a responsive minimum cell width, up to 7ch, scaled down for narrow windows and tables with many columns. Preserve automatic column allocation and wrapping. Very dense tables may still require a wider editor; native visual validation is pending.
