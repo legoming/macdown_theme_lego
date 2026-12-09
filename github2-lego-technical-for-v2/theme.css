@@ -1,4 +1,4 @@
-/* GitHub2 Lego for Typora v2.2.1 — shared decoration layer.
+/* GitHub2 Lego for Typora v2.2.2 — shared decoration layer.
  * Layout, element spacing and syntax palettes are defined in theme.toml.
  * Select only stable Typora v2 block classes.
  */
@@ -9,37 +9,42 @@
   border-radius: 5px; padding-block: .55em;
   padding-inline-start: 1.1em; padding-inline-end: .8em;
 }
-/* Responsive tables: fit the writing column and wrap content instead of scrolling.
- * Typora's .md-table class is on the actual <table> element.
- */
-.ty-document table.md-table,
-.typora-export table.md-table {
-  display: table;
-  box-sizing: border-box;
+/* Fit both table block wrappers and actual tables to the writing column. */
+:is(.ty-document, #write, .typora-export) .md-table {
+  box-sizing: border-box !important;
   width: 100% !important;
   min-width: 0 !important;
-  max-width: 100% !important;
+  max-width: min(100%, var(--ty-content-width, 100%)) !important;
+}
+:is(.ty-document, #write, .typora-export) .md-table:not(table) {
+  contain: inline-size;
+  flex-shrink: 1 !important;
+}
+:is(.ty-document, #write, .typora-export) table {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: min(100%, var(--ty-content-width, 100%)) !important;
   table-layout: auto !important;
 }
-.ty-document table.md-table col,
-.typora-export table.md-table col {
-  width: auto !important;
-}
-.ty-document table.md-table :is(th, td),
-.typora-export table.md-table :is(th, td) {
-  box-sizing: border-box;
+:is(.ty-document, #write, .typora-export) table :is(colgroup, col, th, td) {
   width: auto !important;
   min-width: 0 !important;
-  max-width: none;
+  max-width: none !important;
+}
+:is(.ty-document, #write, .typora-export) table :is(th, td),
+:is(.ty-document, #write, .typora-export) table :is(th, td) * {
+  min-width: 0 !important;
   white-space: normal !important;
   overflow-wrap: anywhere !important;
   word-break: normal !important;
 }
-.ty-document table.md-table :is(th, td) :is(code, a),
-.typora-export table.md-table :is(th, td) :is(code, a) {
-  white-space: inherit !important;
-  overflow-wrap: anywhere !important;
-  word-break: break-word !important;
+:is(.ty-document, #write, .typora-export) table :is(th, td) {
+  box-sizing: border-box !important;
+  padding-inline: clamp(3px, .5em, 8px) !important;
+}
+:is(.ty-document, #write, .typora-export) table :is(th, td) :is(img, svg, video, canvas, pre, code, .md-math-inline) {
+  max-width: 100% !important;
 }
 .ty-document .md-blockquote { padding-block: .6em; }
 .ty-document .md-fences {

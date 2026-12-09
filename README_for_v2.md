@@ -34,3 +34,8 @@ Technical heading numbering remains compatible with Typora 2's **View → Auto N
 The actual Typora desktop app is not available in this environment. The CSS and package structure have been checked, but final visual acceptance should still be performed in Typora 2.
 
 Reference: https://docs.typora.io/extensions/themes
+
+
+### v2.2.2 table follow-up
+
+Constrain table wrappers and actual tables to the writing column, reset explicit column widths, and wrap nested cell text. Automatic column allocation remains enabled; no horizontal scrolling workaround. Native Typora visual validation is pending.

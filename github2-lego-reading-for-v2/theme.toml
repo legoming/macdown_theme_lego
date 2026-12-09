@@ -2,7 +2,7 @@
 name = "GitHub2 Lego Reading for Typora 2"
 color-scheme = "light"
 author = "legoming / Typora v2 adaptation"
-version = "2.2.1"
+version = "2.2.2"
 description = "GitHub2 Lego Reading for Typora 2 — native Typora 2 theme with TOML styling and Shiki syntax highlighting."
 css = "theme.css"
 
