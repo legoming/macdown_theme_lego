@@ -1,9 +1,9 @@
-/* Lego v3.1: native TOML owns typography; CSS supplies targeted decoration
+/* Lego v3.2: native TOML owns typography; CSS supplies targeted decoration
    and responsive table behavior not expressible in theme.toml. */
 .ty-document .md-toc, #write .md-toc {
-  box-sizing:border-box; max-width:100%; background:var(--theme-toc-bg,var(--theme-surface));
-  border:0; border-inline-start:2px solid var(--theme-border); box-shadow:none;
-  padding:12px 16px; border-radius:4px;
+  box-sizing:border-box; max-width:100%; background:transparent;
+  border:0; border-inline-start:1px solid var(--theme-border); box-shadow:none;
+  padding:12px 16px; border-radius:0;
 }
 .ty-document .md-toc a, #write .md-toc a { color:var(--theme-muted); text-decoration:none; }
 .ty-document .md-toc a:hover, #write .md-toc a:hover { color:var(--theme-link); text-decoration:underline; }
