@@ -1,0 +1,125 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+name = "@NAME@"
+color-scheme = "@MODE@"
+author = "legoming"
+version = "@VERSION@"
+description = "Typography refinement for engineering documents and focused reading."
+css = "theme.css"
+
+[vars]
+body-font = 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif'
+heading-font = "$body-font"
+mono-font = '"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace'
+font-size = "@size@"
+font-weight = 400
+line-height = @line@
+letter-spacing = "0"
+content-width = "@width@"
+paragraph-spacing = "@paragraph@"
+text-align = "left"
+table-font-size = "@table@"
+cell-padding = "@cell@"
+@PALETTE@
+
+[elements.headings]
+weight = 600
+color = "$heading"
+line-height = 1.35
+letter-spacing = "0"
+align = "left"
+
+[elements.h1]
+size = "@h1@"
+weight = 700
+line-height = 1.25
+letter-spacing = "-0.01em"
+margin = ["36px", "18px"]
+rule = "none"
+
+[elements.h2]
+size = "@h2@"
+weight = 650
+line-height = 1.32
+margin = ["32px", "12px"]
+rule = "below"
+rule-color = "$border"
+
+[elements.h3]
+size = "@h3@"
+weight = 600
+margin = ["24px", "10px"]
+rule = "none"
+
+[elements.h4]
+size = "@h4@"
+weight = 600
+margin = ["20px", "8px"]
+
+[elements.h5]
+size = "@h5@"
+weight = 600
+margin = ["16px", "8px"]
+
+[elements.h6]
+size = "@h6@"
+weight = 600
+color = "$muted"
+margin = ["16px", "8px"]
+
+[elements.blockquote]
+style = "bar"
+bar-width = "3px"
+bar-color = "$quote-bar"
+color = "$muted"
+bg = "$bg"
+italic = false
+
+[elements.code-block]
+style = "flat"
+bg = "$code-bg"
+color = "$text"
+radius = "8px"
+font-size = "@code@"
+
+[elements.inline-code]
+bg = "$inline-code-bg"
+color = "$text"
+radius = "4px"
+
+[elements.table]
+style = "lines"
+border = "$border"
+header-bg = "$surface"
+header-transform = "none"
+
+[elements.link]
+color = "$link"
+underline = "always"
+
+[elements.strong]
+color = "$heading"
+weight = 650
+
+[elements.hr]
+color = "$border"
+thickness = "1px"
+
+[elements.list]
+bullet = "disc"
+marker-color = "$muted"
+
+[chrome]
+sidebar-bg = "$sidebar-bg"
+page-bg = "$bg"
+text = "$text"
+text-muted = "$muted"
+divider = "$border"
+border = "$border"
+accent = "$accent"
+hover-bg = "$surface-hover"
+tree-selected-bg = "$block-selection"
+tree-selected-fg = "$heading"
+tree-selected-radius = "6px"
+
+[syntax]
+@MODE@ = "github-@MODE@"

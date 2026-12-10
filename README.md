@@ -62,6 +62,9 @@
 旧版 Typora 1 CSS 主题保留不变。
 
 
-## Lego v3.0 — Engineering Design System
+## Lego v3.1 — Typography Refinement
 
 [新一代主题说明](v3/DESIGN_SYSTEM.md) · [四个安装包](v3/dist/) · [回归测试](v3/tests/regression.md)。旧版保留。
+
+
+v3.1: refined typography, neutral palettes, adaptive table column protection. See [design system](v3/DESIGN_SYSTEM.md). v3.0 remains available in Git history.
