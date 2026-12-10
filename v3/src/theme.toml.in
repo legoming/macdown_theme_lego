@@ -3,7 +3,7 @@ name = "@NAME@"
 color-scheme = "@MODE@"
 author = "legoming"
 version = "@VERSION@"
-description = "Reading-first typography with soft paper surfaces and calm visual rhythm."
+description = "Reading-first typography with neutral surfaces and distinct inline code."
 css = "theme.css"
 
 [vars]
@@ -82,7 +82,8 @@ font-size = "@code@"
 
 [elements.inline-code]
 bg = "$inline-code-bg"
-color = "$text"
+color = "$inline-code-fg"
+border = "$inline-code-border"
 radius = "4px"
 
 [elements.table]

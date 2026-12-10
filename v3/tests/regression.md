@@ -91,3 +91,12 @@ $$
 flowchart TD
  A[Boot] --> B[Ready]
 ```
+
+## Inline code appearance (v3.2.1)
+
+正文中的 `ActivityManagerService` 应有独立的前景色、浅灰背景与细微轮廓。Compare `adb shell` and **ordinary bold text**. A long inline token: `com.android.server.am.ActivityManagerService`.
+
+```java
+// Fenced syntax colors should remain unchanged.
+String packageName = "com.android.server";
+```

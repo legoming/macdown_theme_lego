@@ -71,3 +71,6 @@ v3.1: refined typography, neutral palettes, adaptive table column protection. Se
 
 
 v3.2: softer paper palette, shorter line measure, lighter headings, calmer TOC and smaller fenced-code typography. See [design system](v3/DESIGN_SYSTEM.md).
+
+
+v3.2.1: restored neutral background and distinct inline code decoration; v3.2 typography retained.

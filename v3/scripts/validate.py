@@ -25,7 +25,7 @@ def main():
                 assert cfg==tomllib.loads(theme(preset,mode))
                 assert cfg['version']==DATA['version']
                 assert z.read(prefix+'theme.css').decode()==CSS
-            for fg,bg in [('text','bg'),('heading','bg'),('muted','bg'),('link','bg'),('text','code-bg'),('text','inline-code-bg'),('muted','toc-bg')]:
+            for fg,bg in [('text','bg'),('heading','bg'),('muted','bg'),('link','bg'),('text','code-bg'),('inline-code-fg','inline-code-bg'),('muted','toc-bg')]:
                 assert contrast(v[fg],v[bg])>=4.5,(mode,fg,bg)
             print('PASS',name)
     assert CSS.count('{')==CSS.count('}')
